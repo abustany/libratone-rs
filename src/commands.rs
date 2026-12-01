@@ -117,7 +117,7 @@ impl Command<PowerState, ()> for Power {
 
     fn marshal_data(s: PowerState) -> Vec<u8> {
         match s {
-            PowerState::Sleep => "02",
+            PowerState::Sleep => "20",
             PowerState::WakeUp => "00",
         }
         .as_bytes()
